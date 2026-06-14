@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MyLibrary/MyLibrary.vcxproj" Id="193c1158-5ade-4f62-b20d-e561c9d60d4e" />
+  <Project Path="SignDLL/SignDLL.vcxproj" Id="7c1b1d73-6a7f-4cd0-beca-afa0123526d3" />
+  <Project Path="TestApp/TestApp.vcxproj" Id="840105db-73f4-46b6-ad07-f42a84990d09" />
+</Solution>
